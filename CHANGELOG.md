@@ -1,5 +1,14 @@
 # Changelog
 
+## [v1.2.0] - 2025-11-02
+
+Docker Containerisation
+
+### Added
+
+- `Dockerfile`
+
+
 ## [v1.1.0] - 2025-10-24
 
 Various quality of life updates.
